@@ -1,0 +1,28 @@
+# Ignore root-level directories
+/manga/
+/scenes/
+/output/
+/store/
+/tmp/
+/voice/
+/music/
+/chrome-profile/
+/voices/
+/thumbnail/
+/videos/
+/__pycache__/
+
+# Ignore root-level files
+/links.txt
+/output_files_dump.txt
+/information.json
+/information.txt
+/narration_output.json
+/narration.json
+/client_secret.json
+/config.json
+/token.pickle
+/YouTube.json
+
+# Python compiled files in any folder
+*.pyc

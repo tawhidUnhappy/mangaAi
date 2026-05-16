@@ -1,0 +1,12 @@
+{
+  "webtoon_url": "",
+  "chapter_num": 1,
+  "python_cmd": "python",
+  "output_dir": "./tmp/download",
+  "image_format": "jpg",
+  "name": "",
+  "total_episodes": 5,
+  "retry_attempts": 3,
+  "retry_delay_seconds": 5,
+  "error_wait": 3600
+}
